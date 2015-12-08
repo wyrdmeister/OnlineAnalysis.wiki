@@ -1,4 +1,4 @@
-https://github.com/wyrdmeister/OnlineAnalysis/wiki[Home]
+<small align="right">[Home](https://github.com/wyrdmeister/OnlineAnalysis/wiki)</small>
 At the present time, only the Linux platform is supported. The suggested version of Linux, for which detailed instructions are given, is Ubunti (12.04 or later). From the hardware point of view, at least 4Gb of RAM are strongly recommended.
 
 ### Download files

@@ -10,4 +10,4 @@
 
 A software package names OAOffline is available. This package can run the online analysis algorithms on a set of  local files offline. It is mainly intended to test configuration files for the online analysis, but can be used also to analyze data.
 
-Download and install OAOffline
+install_oaoffline[Download and install OAOffline]
